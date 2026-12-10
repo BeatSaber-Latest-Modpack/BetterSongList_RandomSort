@@ -10,7 +10,7 @@
         <EnableFrameworkPathOverride>true</EnableFrameworkPathOverride>
         <FrameworkPathOverride>$(BeatSaberDir)\Beat Saber_Data\Managed</FrameworkPathOverride>
         <MarkPackageReferencesAsExternallyResolved>false</MarkPackageReferencesAsExternallyResolved>
-        <Configurations>Debug-1.29.1;Release-1.29.1;Debug-1.37.1;Release-1.37.1</Configurations>
+        <Configurations>Debug-1.29.1;Release-1.29.1;Debug-1.37.1;Release-1.37.1;Debug-1.47.0;Release-1.47.0</Configurations>
         <Platforms>AnyCPU</Platforms>
     </PropertyGroup>
 
@@ -34,7 +34,7 @@
             <HintPath>$(BeatSaberDir)\Plugins\BetterSongList.dll</HintPath>
             <Private>false</Private>
         </Reference>
-        <Reference Include="DataModels" Condition="$(GameVersion) == '1.37.1'">
+        <Reference Include="DataModels" Condition="$(GameVersion) != '1.29.1'">
             <HintPath>$(BeatSaberDir)\Beat Saber_Data\Managed\DataModels.dll</HintPath>
             <Private>false</Private>
         </Reference>
