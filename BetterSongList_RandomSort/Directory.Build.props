@@ -27,7 +27,7 @@
     <PluginId>BetterSongList_RandomSort</PluginId>
     <PluginName>BetterSongList_RandomSort</PluginName>
     <Authors>TheBlackParrot</Authors>
-    <Version>0.0.1+$(GameVersion)</Version>
+    <Version>0.0.1+$(GameVersion).modpack.1</Version>
     <Description>Adds a random/unsorted sort method for BetterSongList</Description>
     <ProjectSource>https://github.com/TheBlackParrot/BetterSongList_RandomSort</ProjectSource>
     <ProjectHome>https://github.com/TheBlackParrot/BetterSongList_RandomSort</ProjectHome>
