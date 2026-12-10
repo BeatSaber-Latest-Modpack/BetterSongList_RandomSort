@@ -20,8 +20,14 @@ internal class RandomSorter : ISorterPrimitive, ITransformerPlugin
     public float? GetValueFor(BeatmapLevel level)
 #endif
     {
-        return Random.Range(float.MinValue, float.MaxValue);
+        // UnityEngine.Random is main-thread only; BetterSongList sorts on a worker thread.
+        lock (Rng)
+        {
+            return (float)Rng.NextDouble();
+        }
     }
+
+    private static readonly System.Random Rng = new();
 
 #if V1_29_1
     public void ContextSwitch(SelectLevelCategoryViewController.LevelCategory levelCategory, IAnnotatedBeatmapLevelCollection? playlist)
